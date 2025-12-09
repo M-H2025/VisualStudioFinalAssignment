@@ -1,0 +1,30 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "My Favorite Song";
+}
+
+<div class="page-wrap minimal">
+    <div class="video-only">
+        <h1 class="video-title">My Favorite Song</h1>
+
+        <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/kXYiU_JCYtU"
+                    title="YouTube music video"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+            </iframe>
+        </div>
+
+        
+    </div>
+
+    <!-- Animated element -->
+    <div id="music-orb" aria-hidden="true"></div>
+</div>
+
+@section Scripts {
+    <script src="~/js/animate.js"></script>
+}
+
